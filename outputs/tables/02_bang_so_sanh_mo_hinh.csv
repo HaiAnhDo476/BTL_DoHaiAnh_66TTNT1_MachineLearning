@@ -1,0 +1,5 @@
+﻿Mo_Hinh,CV_Recall_Train,Test_Accuracy,Test_Precision,Test_Recall,Test_F1,Test_ROC_AUC
+SVM (RBF),0.9647,0.9737,1.0,0.9286,0.963,0.9927
+Logistic Regression,0.9529,0.9649,0.975,0.9286,0.9512,0.996
+Random Forest,0.9471,0.9649,1.0,0.9048,0.95,0.9947
+Decision Tree (CART),0.8941,0.9298,0.9474,0.8571,0.9,0.9253

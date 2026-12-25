@@ -1,0 +1,5 @@
+﻿Mo_Hinh,Sieu_tham_so_tot_nhat
+Logistic Regression,{'clf__C': 1}
+Decision Tree (CART),"{'clf__max_depth': 2, 'clf__min_samples_leaf': 10}"
+Random Forest,"{'clf__max_depth': None, 'clf__min_samples_leaf': 3, 'clf__n_estimators': 100}"
+SVM (RBF),"{'clf__C': 10, 'clf__gamma': 'scale'}"
